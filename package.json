@@ -30,11 +30,11 @@
   },
   "devDependencies": {
     "@storybook-vue/nuxt": "^10.0.0",
-    "@storybook/addon-a11y": "^10.6.1",
-    "@storybook/addon-vitest": "^10.6.1",
+    "@storybook/addon-a11y": "^11.0.2",
+    "@storybook/addon-vitest": "^11.0.2",
     "@vitest/browser-playwright": "^5.0.1",
-    "monocart-coverage-reports": "^2.13.0",
-    "storybook": "^10.6.1"
+    "monocart-coverage-reports": "^3.3.1",
+    "storybook": "^11.0.2"
   },
   "allowScripts": {
     "esbuild": true,
