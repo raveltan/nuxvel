@@ -36,13 +36,13 @@
   },
   "dependencies": {
     "@clack/prompts": "^1.7.0",
-    "tsx": "^4.23.15"
+    "tsx": "^4.23.16"
   },
   "devDependencies": {
     "@nuxvel/test-helpers": "*",
     "@types/node": "^22.20.3",
     "drizzle-kit": "^0.31.10",
-    "drizzle-orm": "^0.45.2",
+    "drizzle-orm": "^0.45.4",
     "typescript": "^5.9.3",
     "vitest": "^5.0.1"
   },
